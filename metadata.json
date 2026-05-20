@@ -1,0 +1,6 @@
+{
+  "name": "INGESAM - Servicios Generales",
+  "description": "Sitio web corporativo y de cotización inteligente para INGESAM SERVICIOS GENERALES S.A.C. Especialistas en Electrónica, Electricidad y Mecánica Industrial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
