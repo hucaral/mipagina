@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,900&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-blue: #18181b;     /* Stark graphite zinc-900 */
+  --color-brand-cyan: #ea580c;     /* Bright high-visibility orange-600 */
+  --color-brand-orange: #ea580c;   /* Accent hazard orange */
+  --color-brand-dark: #09090b;     /* Absolute charcoal zinc-950 */
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f4f4f2;       /* Classic Ingesam neutral art gallery beige/cream */
+  color: #18181b;                 /* Crisp deep dark text */
+}
+
+/* Custom scrollbars matching the raw material feel */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f4f2;
+  border-left: 2px solid #18181b;
+}
+::-webkit-scrollbar-thumb {
+  background: #18181b;
+  border: 2px solid #f4f4f2;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Hard retro framing panel */
+.artistic-frame {
+  background: #ffffff;
+  border: 3px solid #18181b;
+  box-shadow: 6px 6px 0px 0px #18181b;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.artistic-frame:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px #18181b;
+}
+
+.artistic-frame-orange {
+  background: #ea580c;
+  color: #ffffff;
+  border: 3px solid #18181b;
+  box-shadow: 6px 6px 0px 0px #18181b;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.artistic-frame-orange:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px #18181b;
+}
+
+/* Header line styles with high contrast */
+.artistic-border-b {
+  border-bottom: 3px solid #18181b;
+}
+
+.artistic-border-r {
+  border-right: 3px solid #18181b;
+}
+
+.artistic-border-l {
+  border-left: 3px solid #18181b;
+}
+
+.artistic-border-all {
+  border: 3px solid #18181b;
+}
+
+/* Retro graphic elements */
+.artistic-skew-title {
+  font-family: var(--font-sans);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  transform: skewX(-4deg);
+  font-style: italic;
+}
+
+/* Solid tactical buttons */
+.artistic-btn-solid {
+  background-color: #18181b;
+  color: #ffffff;
+  border: 2px solid #18181b;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.2s ease;
+  box-shadow: 4px 4px 0px 0px #ea580c;
+}
+
+.artistic-btn-solid:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px 0px #ea580c;
+}
+
+.artistic-btn-orange {
+  background-color: #ea580c;
+  color: #ffffff;
+  border: 2px solid #18181b;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.2s ease;
+  box-shadow: 4px 4px 0px 0px #18181b;
+}
+
+.artistic-btn-orange:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px 0px #18181b;
+}
+
+.glow-cyan {
+  box-shadow: 3px 3px 0px 0px #ea580c;
+}
+
+.glow-orange {
+  box-shadow: 3px 3px 0px 0px #18181b;
+}
